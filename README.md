@@ -11,7 +11,14 @@
      ```
 
 2. **Masuk ke folder project** _(lewati jika menggunakan Opsi B)_:
+
    ```bash
    cd nama-repository
    ```
+
+3. **Install Dependencies:**
+   ```bash
+   npm install
+   ```
+
 # template-react-router
