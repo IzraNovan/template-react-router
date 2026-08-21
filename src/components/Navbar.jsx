@@ -11,7 +11,7 @@ function Navbar() {
           <a
             href='#'
             className='text-gray-700 hover:text-blue-600'>
-            Features
+            Profile
           </a>
         </div>
       </div>
